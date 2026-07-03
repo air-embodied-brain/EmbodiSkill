@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+
+# Runtime outputs
+.db/
+.db_*/
+.db_embodiskill*/
+.db_embodiskill_epochs*/
+EmbodiSkill/
+snapshots/
+logs/
+state/
+config/run_config.json
+run_state.json
+*.log
+
+# Databases and serialized artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.pickle
+*.jsonl
+
+# Model and dataset artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+data/alfworld/json_2.1.1/
+data/alfworld/logic/
+data/alfworld/detectors/
+videos/
+training/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Packaging
+build/
+dist/
+*.egg-info/
