@@ -3,7 +3,7 @@
 
 ## Introduction
 This repo is the official implementation of
-[***EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents***](https://arxiv.org/abs/2605.10332v1).
+[***EmbodiSkill: Skill-Aware Reflection for Self-Evolving Embodied Agents***](https://arxiv.org/abs/2605.10332).
 
 EmbodiSkill is a training-free framework for self-evolving embodied agents. It enables agents to improve reusable procedural skills from their own task-execution trajectories through skill-aware reflection. Instead of rewriting the whole skill from coarse trajectory feedback, EmbodiSkill distinguishes whether a trajectory reveals new knowledge, suggests optimization, exposes a skill defect, or simply shows an execution lapse. Based on these targeted signals, it selectively updates the skill body or emphasizes valid guidance in the skill appendix, allowing embodied agents to accumulate more complete, accurate, and executable skills over time.
 
